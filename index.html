@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nuova Vita – Cremas de Frutos Secos 100% Naturales</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,400&family=Nunito:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="cursor" id="cursor"></div>
+<div id="progress-bar"></div>
+
+<!-- NAV -->
+<nav id="navbar">
+  <div class="logo-text">nuova <span>vita</span></div>
+  <ul class="nav-links">
+    <li><a href="#historia">Historia</a></li>
+    <li><a href="#productos">Productos</a></li>
+    <li><a href="#mision">Nosotros</a></li>
+    <li><a href="#beneficios">Beneficios</a></li>
+    <li><a href="#contacto" class="nav-cta">Contacto</a></li>
+  </ul>
+  <button class="nav-hamburger" id="nav-hamburger" aria-label="Menú" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-blob hero-blob-1"></div>
+  <div class="hero-blob hero-blob-2"></div>
+  <div class="hero-content">
+    <div class="hero-badge"><span class="dot"></span> Desde 2019 · Hecho en Colombia</div>
+    <h1>Cremas de<br>frutos secos<br><em>100% naturales</em></h1>
+    <p class="hero-sub">Las hacemos solo con lo que necesitás. Sin azúcar añadida, sin aditivos, sin ingredientes raros. Solo frutos secos de verdad.</p>
+    <div class="hero-btns">
+      <button class="btn-primary" onclick="document.getElementById('productos').scrollIntoView({behavior:'smooth'})">Ver productos</button>
+      <button class="btn-outline" onclick="document.getElementById('historia').scrollIntoView({behavior:'smooth'})">Cómo empezó todo</button>
+    </div>
+  </div>
+  <div class="hero-visual">
+    <div class="hero-jar">
+      <span class="leaf-deco leaf-1"></span>
+      <span class="leaf-deco leaf-2"></span>
+      <div class="jar-inner">
+        <div class="jar-lid"></div>
+        <div class="jar-label">
+          <strong>Crema de Maní</strong>
+          100% natural
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BADGES ROW -->
+<div class="badges-row">
+  <div class="badge-item"><span class="icon"></span> Gluten Free</div>
+  <div class="badge-item"><span class="icon"></span> Sin conservantes</div>
+  <div class="badge-item"><span class="icon"></span> Sin colorantes</div>
+  <div class="badge-item"><span class="icon"></span> Vegan friendly</div>
+  <div class="badge-item"><span class="icon"></span> Sin azúcar añadida</div>
+  <div class="badge-item"><span class="icon"></span> Apto diabéticos</div>
+</div>
+
+<!-- HISTORIA -->
+<section id="historia">
+  <div class="reveal-l">
+    <div class="section-label">Cómo empezó todo</div>
+    <h2>Nació de querer<br><em>comer mejor</em></h2>
+    <div class="historia-card">
+      <p>Nuova VITA la empezó <strong>María Paulina Otero</strong> en 2019, después de buscar opciones más sanas para su propia alimentación.</p>
+      <br>
+      <p>Lo que empezó como algo personal se fue convirtiendo en algo más grande: hacer productos honestos que ayuden a las familias a comer mejor de verdad.</p>
+      <br>
+      <p>Más que una marca, Nuova VITA es una <strong>forma de hacer las cosas</strong>: con ingredientes reales, sin atajos y pensando en quien la va a comer.</p>
+      <div class="historia-stat">
+        <strong>2019</strong>
+        <span>Año de fundación</span>
+      </div>
+    </div>
+  </div>
+  <div class="reveal-r" style="padding-top:40px;">
+    <div style="display:grid;gap:20px;">
+      <div class="benefit-card">
+        <div class="benefit-icon"></div>
+        <h4>Para todos en casa</h4>
+        <p>Los pueden comer los niños, los adultos y también quienes tienen diabetes.</p>
+      </div>
+      <div class="benefit-card">
+        <div class="benefit-icon"></div>
+        <h4>Sin rellenos ni trucos</h4>
+        <p>Solo frutos secos, nada más. Lo que ves en la etiqueta es lo que hay.</p>
+      </div>
+      <div class="benefit-card">
+        <div class="benefit-icon"></div>
+        <h4>En frasco de vidrio</h4>
+        <p>Reutilizable, duradero y mucho más amigable con el ambiente.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRODUCTOS -->
+<section id="productos">
+  <div class="reveal">
+    <div class="section-label">Lo que hacemos</div>
+    <h2>Encontrá<br>tu <em>favorito</em></h2>
+  </div>
+  <div class="filter-tabs reveal" style="transition-delay:.1s">
+    <button class="filter-tab active" data-filter="all">Todos</button>
+    <button class="filter-tab" data-filter="clasica">Línea Clásica</button>
+    <button class="filter-tab" data-filter="especial">Especiales</button>
+    <button class="filter-tab" data-filter="cafe">Línea Café</button>
+    <button class="filter-tab" data-filter="institucional">Institucional</button>
+  </div>
+  <div class="products-grid" id="products-grid">
+
+    <div class="product-card reveal" data-category="clasica" data-idx="0" style="transition-delay:.05s">
+      <div class="product-thumb" style="background:linear-gradient(135deg,#F5DEB3,#D2B48C)">🥜<div class="shelf-badge">6 meses</div></div>
+      <div class="product-body">
+        <h3>Crema de Maní</h3>
+        <p>La de siempre. Solo maní, nada más. Cremosa y lista para todo.</p>
+        <div class="product-tags"><span class="tag">Sin azúcar</span><span class="tag">Sin sal</span><span class="tag green">Vegan</span><span class="tag">Gluten free</span></div>
+      </div>
+    </div>
+
+    <div class="product-card reveal" data-category="clasica" data-idx="1" style="transition-delay:.1s">
+      <div class="product-thumb" style="background:linear-gradient(135deg,#EDEDED,#C8C8C8)">🫘<div class="shelf-badge">6 meses</div></div>
+      <div class="product-body">
+        <h3>Crema de Almendras</h3>
+        <p>Suave, sin nada de más. Solo almendras tostadas con su sabor natural.</p>
+        <div class="product-tags"><span class="tag">Sin azúcar</span><span class="tag green">Vegan</span><span class="tag">Gluten free</span></div>
+      </div>
+    </div>
+
+    <div class="product-card reveal" data-category="clasica" data-idx="2" style="transition-delay:.15s">
+      <div class="product-thumb" style="background:linear-gradient(135deg,#F0E6D3,#C4A882)">🌰<div class="shelf-badge">6 meses</div></div>
+      <div class="product-body">
+        <h3>Crema de Marañón</h3>
+        <p>Intensa y cremosa. Solo marañón tostado, en su versión más pura.</p>
+        <div class="product-tags"><span class="tag">Sin azúcar</span><span class="tag green">Vegan</span><span class="tag">Gluten free</span></div>
+      </div>
+    </div>
+
+    <div class="product-card reveal" data-category="clasica" data-idx="3" style="transition-delay:.2s">
+      <div class="product-thumb" style="background:linear-gradient(135deg,#F5DEB3,#A08040)">🥜<div class="shelf-badge">6 meses</div></div>
+      <div class="product-body">
+        <h3>Crema de Maní Crunchy</h3>
+        <p>Cremosa por dentro, con trocitos de maní que le dan el crunchy.</p>
+        <div class="product-tags"><span class="tag">Sin azúcar</span><span class="tag green">Vegan</span><span class="tag">Gluten free</span></div>
+      </div>
+    </div>
+
+    <div class="product-card reveal" data-category="especial" data-idx="4" style="transition-delay:.05s">
+      <div class="product-thumb" style="background:linear-gradient(135deg,#C4A882,#8B5A2B)">🍮<div class="shelf-badge">3 meses</div></div>
+      <div class="product-body">
+        <h3>Marañón con Arequipe</h3>
+        <p>Marañón con arequipe sin azúcar. Dulce, pero sin pasarse.</p>
+        <div class="product-tags"><span class="tag">Sin azúcar</span><span class="tag">Sin conservantes</span><span class="tag">Gluten free</span></div>
+      </div>
+    </div>
+
+    <div class="product-card reveal" data-category="especial" data-idx="5" style="transition-delay:.1s">
+      <div class="product-thumb" style="background:linear-gradient(135deg,#F5F0E0,#B0A070)">🥥<div class="shelf-badge">3 meses</div></div>
+      <div class="product-body">
+        <h3>Marañón con Coco</h3>
+        <p>Marañón y coco deshidratado. Cremoso con un toque crujiente.</p>
+        <div class="product-tags"><span class="tag">Sin azúcar</span><span class="tag green">Vegan</span><span class="tag">Gluten free</span></div>
+      </div>
+    </div>
+
+    <div class="product-card reveal" data-category="especial" data-idx="6" style="transition-delay:.15s">
+      <div class="product-thumb" style="background:linear-gradient(135deg,#2C1810,#6B3A1F)">🍫<div class="shelf-badge">6 meses</div></div>
+      <div class="product-body">
+        <h3>Marañón con Avellana y Cacao</h3>
+        <p>Como un chocolate negro pero en crema. Endulzado solo con stevia.</p>
+        <div class="product-tags"><span class="tag">Sin azúcar</span><span class="tag green">Vegan</span><span class="tag">Gluten free</span></div>
+      </div>
+    </div>
+
+    <div class="product-card reveal" data-category="especial" data-idx="7" style="transition-delay:.2s">
+      <div class="product-thumb" style="background:linear-gradient(135deg,#8BC34A,#4A7C1A)">🍃<div class="shelf-badge">6 meses</div></div>
+      <div class="product-body">
+        <h3>Crema de Pistacho</h3>
+        <p>Solo pistacho. Su sabor natural, sin nada que lo tape.</p>
+        <div class="product-tags"><span class="tag">Sin azúcar</span><span class="tag green">Vegan</span><span class="tag">Gluten free</span></div>
+      </div>
+    </div>
+
+    <div class="product-card reveal" data-category="especial" data-idx="8" style="transition-delay:.25s">
+      <div class="product-thumb" style="background:linear-gradient(135deg,#F5F0E8,#D4C4A0)">🌿<div class="shelf-badge">3 meses</div></div>
+      <div class="product-body">
+        <h3>Crema de Macadamia</h3>
+        <p>Suave y cremosa. La macadamia en su forma más simple.</p>
+        <div class="product-tags"><span class="tag">Sin azúcar</span><span class="tag">Gluten free</span></div>
+      </div>
+    </div>
+
+    <div class="product-card reveal" data-category="especial" data-idx="9" style="transition-delay:.3s">
+      <div class="product-thumb" style="background:linear-gradient(135deg,#D4A88C,#6B3A1F)">🫙<div class="shelf-badge">3 meses</div></div>
+      <div class="product-body">
+        <h3>Marañón con Canela</h3>
+        <p>Marañón con un toque cálido de canela. Reconforta en cada cucharada.</p>
+        <div class="product-tags"><span class="tag">Sin azúcar</span><span class="tag">Gluten free</span></div>
+      </div>
+    </div>
+
+    <div class="product-card reveal" data-category="cafe" data-idx="10" style="transition-delay:.05s">
+      <div class="product-thumb" style="background:linear-gradient(135deg,#3D2314,#6B4423)">☕<div class="shelf-badge">6 meses</div></div>
+      <div class="product-body">
+        <h3>Marañón con Café</h3>
+        <p>Para los que aman el café. Marañón con ese sabor intenso que te despierta.</p>
+        <div class="product-tags"><span class="tag">Sin azúcar</span><span class="tag">Gluten free</span></div>
+      </div>
+    </div>
+
+    <div class="product-card reveal" data-category="cafe" data-idx="11" style="transition-delay:.1s">
+      <div class="product-thumb" style="background:linear-gradient(135deg,#5D3A1A,#D4A870)">🌸<div class="shelf-badge">6 meses</div></div>
+      <div class="product-body">
+        <h3>Marañón Café-Vainilla</h3>
+        <p>Café y vainilla en una sola crema. Una combinación que engancha.</p>
+        <div class="product-tags"><span class="tag">Sin azúcar</span><span class="tag">Gluten free</span></div>
+      </div>
+    </div>
+
+    <div class="product-card reveal" data-category="cafe" data-idx="12" style="transition-delay:.15s">
+      <div class="product-thumb" style="background:linear-gradient(135deg,#2A1610,#8B5A30)">🍵<div class="shelf-badge">6 meses</div></div>
+      <div class="product-body">
+        <h3>Marañón Mocachino</h3>
+        <p>Café, marañón y chocolate sin azúcar. Como un mochaccino untable.</p>
+        <div class="product-tags"><span class="tag">Sin azúcar</span><span class="tag">Gluten free</span></div>
+      </div>
+    </div>
+
+    <div class="product-card reveal" data-category="institucional" data-idx="13" style="transition-delay:.05s">
+      <div class="product-thumb" style="background:linear-gradient(135deg,#F5EFE3,#C4A882)">🏢<div class="shelf-badge">500g</div></div>
+      <div class="product-body">
+        <h3>Línea Institucional – Clásicos</h3>
+        <p>Almendra, pistacho, maní y macadamia en presentación de 500g para uso profesional.</p>
+        <div class="product-tags"><span class="tag">Uso profesional</span><span class="tag">Sin aditivos</span><span class="tag">Gluten free</span></div>
+      </div>
+    </div>
+
+    <div class="product-card reveal" data-category="institucional" data-idx="14" style="transition-delay:.1s">
+      <div class="product-thumb" style="background:linear-gradient(135deg,#1A0F0A,#4A2010)">🎯<div class="shelf-badge">500g</div></div>
+      <div class="product-body">
+        <h3>Línea Institucional – Chocolate</h3>
+        <p>Marañón tostado, avellana-chocolate blanco y avellana-cacao. 500g para profesionales.</p>
+        <div class="product-tags"><span class="tag">Uso profesional</span><span class="tag">Sin azúcar</span><span class="tag green">Vegan</span></div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- MODAL -->
+<div class="modal-overlay" id="modal-overlay" role="dialog" aria-modal="true">
+  <div class="modal">
+    <button class="modal-close" id="modal-close" aria-label="Cerrar">✕</button>
+    <div class="modal-icon" id="modal-icon"></div>
+    <h3 id="modal-title"></h3>
+    <p id="modal-desc"></p>
+    <div class="modal-meta" id="modal-tags"></div>
+  </div>
+</div>
+
+<!-- MISION / VISION -->
+<section id="mision">
+  <div class="mv-card reveal-l">
+    <div class="mv-icon"></div>
+    <h3>Qué hacemos</h3>
+    <p>Hacemos cremas de frutos secos 100% naturales, con ingredientes reales y sin atajos. Queremos que comer sano no sea un sacrificio.</p>
+    <br>
+    <p>Cada crema que hacemos lleva ingredientes que podés leer y entender. También queremos que más personas entiendan por qué importa comer bien.</p>
+  </div>
+  <div class="mv-card reveal-r">
+    <div class="mv-icon"></div>
+    <h3>A dónde vamos</h3>
+    <p>Queremos que las cremas Nuova Vita lleguen a más mesas. En Colombia y en el mundo.</p>
+    <br>
+    <p>Seguimos probando, combinando y mejorando para tener siempre algo nuevo que ofrecerle a quienes confían en nosotros.</p>
+  </div>
+</section>
+
+<!-- BENEFICIOS -->
+<section id="beneficios">
+  <div class="reveal" style="text-align:center;max-width:600px;margin:0 auto 10px">
+    <div class="section-label">¿Por qué Nuova Vita?</div>
+    <h2>Lo que notás <em>desde el primer bocado</em></h2>
+  </div>
+  <div class="benefits-grid">
+    <div class="benefit-card reveal" style="transition-delay:.05s"><div class="benefit-icon">💪</div><h4>Te da energía de verdad</h4><p>Grasas buenas que sacian y te mantienen con energía durante el día, sin el bajón del azúcar.</p></div>
+    <div class="benefit-card reveal" style="transition-delay:.1s"><div class="benefit-icon">🩺</div><h4>Sin azúcar, en serio</h4><p>Sin azúcares añadidos. Una buena opción si necesitás cuidar tu ingesta de azúcar o sal.</p></div>
+    <div class="benefit-card reveal" style="transition-delay:.15s"><div class="benefit-icon">👶</div><h4>Para todos en casa</h4><p>Los pueden comer los chicos y los grandes. Son nutritivos y van bien para todos los días.</p></div>
+    <div class="benefit-card reveal" style="transition-delay:.2s"><div class="benefit-icon">🔬</div><h4>Lo que dice, tiene</h4><p>Solo ingredientes naturales. Sin conservantes, sin colorantes, sin ingredientes que no entendés.</p></div>
+    <div class="benefit-card reveal" style="transition-delay:.25s"><div class="benefit-icon">🌱</div><h4>Aptos para veganos</h4><p>La mayoría de nuestros sabores son veganos. Sin animales, sin rellenos, sin drama.</p></div>
+    <div class="benefit-card reveal" style="transition-delay:.3s"><div class="benefit-icon">🥇</div><h4>Certificados y seguros</h4><p>Tenemos registro sanitario RSA No. 0018794-2022. Podés comerlos con tranquilidad.</p></div>
+  </div>
+</section>
+
+<!-- ALMACENAMIENTO -->
+<section id="almacenamiento">
+  <div class="reveal" style="text-align:center;max-width:600px;margin:0 auto 10px">
+    <div class="section-label">Para que rinda bien</div>
+    <h2>Cómo guardarla <em>&amp; usarla</em></h2>
+  </div>
+  <div class="storage-grid">
+    <div class="reveal-l">
+      <ul class="storage-tips">
+        <li><span class="tip-icon"></span><div class="tip-text"><strong>No necesita heladera</strong><br>Las guardás a temperatura ambiente y listo. No necesitan refrigeración.</div></li>
+        <li><span class="tip-icon"></span><div class="tip-text"><strong>El frasco, reutilizalo</strong><br>Cuando se acabe la crema, el frasco te queda. Duradero y reutilizable.</div></li>
+        <li><span class="tip-icon"></span><div class="tip-text"><strong>Sabés cuánto dura</strong><br>Clásicas: 6 meses. Especiales con arequipe o coco: 3 meses.</div></li>
+      </ul>
+    </div>
+    <div class="reveal-r">
+      <p style="opacity:.85;margin-bottom:24px;font-size:1rem;">Las podés poner en casi todo:</p>
+      <div class="uses-grid">
+        <div class="use-item"><span></span>Pancakes & waffles</div>
+        <div class="use-item"><span></span>Frutas & yogur</div>
+        <div class="use-item"><span></span>Tostadas & pan</div>
+        <div class="use-item"><span></span>Galletas & pasteles</div>
+        <div class="use-item"><span></span>Batidos & leches</div>
+        <div class="use-item"><span></span>Helados caseros</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- POLÍTICA -->
+<section id="politica">
+  <div class="reveal" style="text-align:center;max-width:600px;margin:0 auto 10px">
+    <div class="section-label">Para distribuidores</div>
+    <h2>Así trabajamos con <em>distribuidores</em></h2>
+  </div>
+  <div class="policy-grid">
+    <div class="policy-card reveal" style="transition-delay:.05s"><div class="pol-icon">💬</div><h4>Precios según tu volumen</h4><p>Los precios los hablamos según cuánto vas a manejar. No hay una lista fija, lo definimos juntos.</p></div>
+    <div class="policy-card reveal" style="transition-delay:.1s"><div class="pol-icon">🚚</div><h4>Entrega coordinada</h4><p>Coordinamos la distribución según tu ubicación para que llegue bien y a tiempo.</p></div>
+    <div class="policy-card reveal" style="transition-delay:.15s"><div class="pol-icon">📣</div><h4>Te ayudamos a vender</h4><p>Te damos materiales de apoyo para que puedas vender más fácil. No te dejamos solo.</p></div>
+    <div class="policy-card reveal" style="transition-delay:.2s"><div class="pol-icon">🤝</div><h4>Compartimos la misma filosofía</h4><p>Buscamos aliados que crean en lo mismo que nosotros: calidad, honestidad y salud.</p></div>
+  </div>
+</section>
+
+<!-- CONTACTO -->
+<section id="contacto">
+  <div class="reveal">
+    <div class="section-label">Hablemos</div>
+    <h2>¿<em>Hablamos?</em></h2>
+    <p class="contact-sub">Escribinos para lo que necesitás: preguntas, pedidos o si querés ser distribuidor. Respondemos rápido.</p>
+  </div>
+  <div class="contact-cards reveal" style="transition-delay:.1s">
+    <a class="contact-card" href="https://instagram.com/nuovavita_co" target="_blank" rel="noopener">
+      <div class="cc-icon"></div><div class="cc-label">Instagram</div><div class="cc-val">@nuovavita_co</div>
+    </a>
+    <a class="contact-card" href="mailto:nuovavita.co@gmail.com">
+      <div class="cc-icon"></div><div class="cc-label">Email</div><div class="cc-val">nuovavita.co@gmail.com</div>
+    </a>
+    <a class="contact-card" href="tel:+573162485871">
+      <div class="cc-icon"></div><div class="cc-label">Teléfono</div><div class="cc-val">316 248 5871</div>
+    </a>
+  </div>
+  <div class="reveal" style="transition-delay:.2s">
+    <span class="sanitary">Registro Sanitario RSA-0018794-2022</span>
+  </div>
+</section>
+
+<footer>
+  <p>© 2025 <strong>Nuova Vita</strong> · Cremas de frutos secos 100% naturales · Hecho con ❤️ en Colombia</p>
+</footer>
+
+<button id="back-top" aria-label="Volver arriba">↑</button>
+
+<script src="db.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
